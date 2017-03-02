@@ -1,4 +1,12 @@
-### User's biography
+## Questions
+* [User's Biography](#users-biography)
+* User's Email Address
+* User's Follower Count
+* User's Following Count
+* User's Location
+* [User's Name](#users-name)
+
+### [User's biography](#users-biography)
 
 **Intent Name:** 'biographyOfAUser'  
 **Entities involved:** 'user'  
@@ -21,7 +29,7 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 * Get me the biography for `<user>`
 * Tell me what `<user>`'s biography is
 
-### User's biography
+### [User's Name](#users-name)
 
 **Intent Name:** 'usersName'
 **Entities involved:** 'user'
