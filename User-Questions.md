@@ -8,7 +8,7 @@
 
 ### [User's biography](#users-biography)
 
-**Intent Name:** 'biographyOfAUser'  
+**Intent Name:** 'usersBiography'  
 **Entities involved:** 'user'  
 **GitHub Code:**
 ```
