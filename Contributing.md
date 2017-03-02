@@ -1,0 +1,7 @@
+We are always trying to teach GitBot more so that he can be as helpful as possible.  
+If there is a question you would like GitBot to be able to deal with you should propose it with:
+* The question
+* The unique intent name for your question
+* The entities associated with the question
+* The code to query GitHub from GitBot
+* As many unique utterances of the question as possible (Minimum of 10)
