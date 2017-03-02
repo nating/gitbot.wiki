@@ -3,5 +3,5 @@ If there is a question you would like GitBot to be able to deal with you should 
 * The question
 * The unique intent name for your question
 * The entities associated with the question
-* The code to query GitHub from GitBot
+* The C# code to query GitHub from GitBot
 * As many unique utterances of the question as possible (Minimum of 10)
