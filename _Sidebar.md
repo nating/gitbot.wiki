@@ -4,6 +4,8 @@
 
 **Questions**
 * [Repositories]()
+* [Commits]()
+* [Issues]()
 * [Users]()
 
 **Contributing**
