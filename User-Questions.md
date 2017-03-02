@@ -4,10 +4,10 @@
 * [User's Following Count](#users-following-count)
 * [User's Location](#users-location)
 * [User's Name](#users-name)
-
+  
 ---
 
-### [User's biography](#users-biography)
+## [User's Biography](#users-biography)
 
 **Intent Name:** 'usersBiography'  
 **Entities involved:** 'user'  
@@ -32,7 +32,107 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 
 ---
 
-### [User's Name](#users-name)
+## [User's Email address](#users-email-address)
+
+**Intent Name:** 'usersEmail'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+var gitbotResponse = ($"{user}'s email address is {u.Email}.");
+```  
+**Unique Utterances**
+* What is `<user>`'s email?
+* What is the email of `<user>`?
+* What's `<user>`'s email address?
+* What's the email address of `<user>`?
+* email of `<user>`?
+* email `<user>`
+* `<user>`'s email?
+* `<user>` email
+* email address `<user>`
+* `<user>` email address
+* Show me `<user>`'s email
+* Get me the email address for `<user>`
+* Tell me what `<user>`'s email address is
+
+---
+
+## [User's Follower Count](#users-follower-count)
+
+**Intent Name:** 'usersFollowerCount'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+var gitbotResponse = ($"{user}'s has {u.Followers} followers.");
+```  
+**Unique Utterances**
+* How many followers does `<user>` have?
+* How many people follow `<user>`?
+* How many people is `<user>` followed by?
+* `<user>` has how many followers?
+* Number of followers of `<user>`?
+* Amount who follow `<user>`
+* Tell me the number of people who follow `<user>`.
+* Get me the number of users who follow `<user>`.
+* `<user>` is followed by what amount of people?
+* `<user>` is followed by how many?
+
+---
+
+## [User's Following Count](#users-following-count)
+
+**Intent Name:** 'usersFollowingCount'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+var gitbotResponse = ($"{user} is following {u.Following} users.");
+```  
+**Unique Utterances**
+* How many does `<user>` follow?
+* How many people are followed by `<user>`?
+* How many users does `<user>` follow?
+* `<user>` is following what number of people?
+* Number who `<user>` follows?
+* Amount who are followed by `<user>`
+* Tell me the number of people who `<user>` follows.
+* Get me the number of users who are followed by `<user>`.
+* `<user>` is following how many?
+* `<user>` following number
+
+---
+
+## [User's Location](#users-location)
+
+**Intent Name:** 'usersLocation'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+var gitbotResponse = ($"{user}'s location is {u.Location}.");
+```  
+**Unique Utterances**
+* Where is `<user>` from?
+* Where does `<user>` live?
+* In what location is `<user>`?
+* `<user>` is where?
+* Place of `<user>`
+* `<user>` position
+* `<user>` is in what place?
+* Where can I find `<user>`?
+* Where in the world is `<user>`?
+* `<user>` location
+* `<user>` is from where?
+
+---
+
+## [User's Name](#users-name)
 
 **Intent Name:** 'usersName'  
 **Entities involved:** 'user'  
@@ -40,7 +140,7 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
 var u = await github.User.Get(user);
-var gitbotResponse = ($"{user}'s bio is \"{u.Name}\".");
+var gitbotResponse = ($"{user}'s real name is \"{u.Name}\".");
 ```
 **Unique Utterances**
 * What is the name of `<user>`?
