@@ -1,9 +1,9 @@
 ## Questions
 * [User's Biography](#users-biography)
-* User's Email Address
-* User's Follower Count
-* User's Following Count
-* User's Location
+* [User's Email Address](#users-email-address)
+* [User's Follower Count](#users-follower-count)
+* [User's Following Count](#users-following-count)
+* [User's Location](#users-location)
 * [User's Name](#users-name)
 
 ### [User's biography](#users-biography)
@@ -31,8 +31,8 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 
 ### [User's Name](#users-name)
 
-**Intent Name:** 'usersName'
-**Entities involved:** 'user'
+**Intent Name:** 'usersName'  
+**Entities involved:** 'user'  
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
