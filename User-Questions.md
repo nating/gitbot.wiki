@@ -1,4 +1,3 @@
-## Questions
 * [User's Biography](#users-biography)
 * [User's Email Address](#users-email-address)
 * [User's Follower Count](#users-follower-count)
