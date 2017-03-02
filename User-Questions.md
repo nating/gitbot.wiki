@@ -5,6 +5,8 @@
 * [User's Location](#users-location)
 * [User's Name](#users-name)
 
+---
+
 ### [User's biography](#users-biography)
 
 **Intent Name:** 'usersBiography'  
@@ -27,6 +29,8 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 * Show me `<user>`'s biography
 * Get me the biography for `<user>`
 * Tell me what `<user>`'s biography is
+
+---
 
 ### [User's Name](#users-name)
 
