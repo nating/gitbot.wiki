@@ -8,6 +8,5 @@
 * [Issues](https://github.com/nating/gitbot/wiki/Issue-Questions)
 * [Users](https://github.com/nating/gitbot/wiki/User-Questions)
 
-**Contributing**
-* [Adding Questions](https://github.com/nating/gitbot/wiki/Adding-Questions)
+[**Contributing**](https://github.com/nating/gitbot/wiki/Contributing)
 
