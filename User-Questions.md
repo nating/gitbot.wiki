@@ -125,7 +125,7 @@ var gitbotResponse = ($"{user}'s location is {u.Location}.");
 * Place of `<user>`
 * `<user>` position
 * `<user>` is in what place?
-* Where can I find `<user>`?
+* What place is `<user>` from?
 * Where in the world is `<user>`?
 * `<user>` location
 * `<user>` is from where?
