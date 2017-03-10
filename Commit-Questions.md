@@ -1,10 +1,13 @@
 * [Last commit on a repository](#last-commit-on-repository)
+* [Number of commits by user on repo ](#number-commits-user-repo)
+* [User's last x commits](#User-last-x-commits)
 * [Last person to commit on a repository](#last-person-commit-on-repository)
+
 ---
 
 ## [Last commit on a repository](#last-commit-on-repository)
 
-**Intent Name:** 'commitLast'  
+**Intent Name:** 'lastCommit'  
 **Entities involved:** 'commit'  
 **GitHub Code:**
 ```
@@ -26,8 +29,55 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 
 ---
 
+## [Number of commits by user on repo ](#number-commits-user-repo)
+**Intent Name:** 'numberOfCommitsByUserOnRepo'  
+**Entities involved:** 'commit'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var total = "";
+gitbotResponse = ($"{user} has made {total} commits on {repoOwner}/{repoName}.");
+```  
+**Unique Utterances**
+* How many commits has `<user>` made on `<repo>`?	
+* `<user>` made how many commits on  `<repo>`
+*  The number of commits `<user>` made on `<repo>`
+* Show me the number of `<user>`'s commits on `<repo>`
+* Tell me the quantity of `<user>`'s commits on `<repo>`
+* Get the number of `<user>`'s commits on `<repo> `for me
+* Display the number of `<user>`'s commits on `<repo> 
+*  `<user>`'s commits on `<repo> has how many
+* Tell me `<user>`'s has how many commits on `<repo> 
+* represent `<user>`'s number of commits on `<repo> 
+
+
+---
+
+## [User's last x commits](#User-last-x-commits)
+**Intent Name:** 'lastNumberOfCommitsByUser'  
+**Entities involved:** 'commit'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var commits = "";
+gitbotResponse = ($"Here are the last {number} commits by {user} on {repoOwner}/{repoName}:{commits}.");
+```  
+**Unique Utterances**
+* What is `<user>`'s last `<x>` commits?
+* the last `<x>` commits of `<user>`
+*  `<user>`'s last `<x>` commits
+* Show me the last `<x>` commits of `<user>`
+* Tell me the last `<x>` commits of `<user>`
+* Get the last `<x>` commits of `<user>`for me
+* Display the last `<x>` commits by `<user>`
+*  `<user>`'s last `<x>` commits are what
+* Tell me `<user>`'s last `<x>` commits 
+* represent `<user>`'s last `<x>` commits for me
+
+---
+
 ## [Last person to commit on a repository](#last-person-commit-on-repository)
-**Intent Name:** 'commitLastPerson'  
+**Intent Name:** 'lastPersonToCommit'  
 **Entities involved:** 'commit'  
 **GitHub Code:**
 ```
@@ -48,5 +98,7 @@ gitbotResponse = ($"The last person to commit on {repoOwner}/{repoName} was {com
 * represent the last person that committed to `<repo>`
 
 ---
+
+
 
 
