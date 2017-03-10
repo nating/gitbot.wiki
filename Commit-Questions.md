@@ -1,14 +1,14 @@
-* [Last commit on a repository](#last-commit-on-repository)
-* [Last commits on a repository](#last-commits-on-repository)
-* [User's last commit on a repository](#users-last-commit-on-repository)
-* [Time of user's last commit on a repository](#time-users-last-commit-repository)
-* [Number of commits by user on repo](#number-commits-user-repo)
+* [Last commit on a repository](#last-commit-on-a-repository)
+* [Last commits on a repository](#last-commits-on-a-repository)
+* [User's last commit on a repository](#users-last-commit-on-a-repository)
+* [Time of user's last commit on a repository](#time-of-users-last-commit-on-a-repository)
+* [Number of commits by user on a repository](#number-of-commits-by-a-user-on-a-repository)
 * [User's last commits](#users-last-commits)
-* [Last person to commit on a repository](#last-person-to-commit-on-repository)
+* [Last person to commit on a repository](#last-person-to-commit-on-a-repository)
 
 ---
 
-## [Last commit on repository](#last-commit-on-repository)
+## [Last commit on a repository](#last-commit-on-a-repository)
 
 **Intent Name:** 'lastCommitOnRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
