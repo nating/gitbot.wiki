@@ -1,4 +1,5 @@
 * [Last commit on a repository](#last-commit-on-repository)
+* [Time of the user's last commit on repo ](#time-users-last-commit-repo)
 * [Number of commits by user on repo ](#number-commits-user-repo)
 * [User's last x commits](#User-last-x-commits)
 * [Last person to commit on a repository](#last-person-commit-on-repository)
@@ -29,6 +30,29 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 
 ---
 
+## [Time of the user's last commit on repo ](#time-users-last-commit-repo)
+
+**Intent Name:** 'timeOfUsersLastCommitOnRepo'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var time = "";
+gitbotResponse = ($"{time} is when {user} last commited on {repoOwner}/{repoName}.");
+```
+**Unique Utterances**
+* When was `<user>`’s last commit on `<repo>`?	
+* The last commit of `<user>` on `<repo>` is when
+* Show me the time of `<user>`’s last commit on `<repo>`
+* Tell me when did the `<user>` commit the last time
+* when did `<user>`’s commit to `<repo>` the last time?	
+* Represent the time of `<user>`’s last commit on `<repo>` for me
+* `<user>`’s last commit on `<repo>` is when
+* Get me the time of `<user>`’s last commit on `<repo>`
+* Tell me `<user>`'s last commit on `<repo>` is at what time
+
+---
+
 ## [Number of commits by user on repo ](#number-commits-user-repo)
 **Intent Name:** 'numberOfCommitsByUserOnRepo'  
 **Entities involved:** 'commit'  
@@ -45,10 +69,10 @@ gitbotResponse = ($"{user} has made {total} commits on {repoOwner}/{repoName}.")
 * Show me the number of `<user>`'s commits on `<repo>`
 * Tell me the quantity of `<user>`'s commits on `<repo>`
 * Get the number of `<user>`'s commits on `<repo> `for me
-* Display the number of `<user>`'s commits on `<repo> 
-*  `<user>`'s commits on `<repo> has how many
-* Tell me `<user>`'s has how many commits on `<repo> 
-* represent `<user>`'s number of commits on `<repo> 
+* Display the number of `<user>`'s commits on `<repo>`
+*  `<user>`'s commits on `<repo>` has how many
+* Tell me `<user>`'s has how many commits on `<repo>`
+* represent `<user>`'s number of commits on `<repo>` 
 
 
 ---
