@@ -1,8 +1,9 @@
 * [Last commit on a repository](#last-commit-on-repository)
-* [User's last commit on a repository](#user-last-commit-on-repository)
-* [Time of the user's last commit on repo ](#time-users-last-commit-repo)
-* [Number of commits by user on repo ](#number-commits-user-repo)
-* [User's last x commits](#User-last-x-commits)
+* [Last x commits on a repository](#last-x-commits-on-repository)
+* [User's last commit on a repository](#users-last-commit-on-repository)
+* [Time of user's last commit on a repository](#time-users-last-commit-repository)
+* [Number of commits by user on repo](#number-commits-user-repo)
+* [User's last x commits](#Users-last-x-commits)
 * [Last person to commit on a repository](#last-person-commit-on-repository)
 
 ---
@@ -28,6 +29,29 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 * commit of `<repo>` the last time 
 * give me `<repo>`'s last commit
 * represent the last commit of `<repo>`
+
+---
+
+## [Last x commits on a repository](#Last-x-commits-on-repository)
+**Intent Name:** 'lastNumberOfCommitsOnRepo'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var commits = "";
+gitbotResponse = ($"Here are the last {number} commits on {repoOwner}/{repoName}:{commits}.");
+```  
+**Unique Utterances**
+* What are the last `<number>` commits on `<repo>`?
+* The last `<number>` commits on `<repo>`
+*  `<repo>`'s last `<x>` commits
+* Show me the last `<x>` commits on `<repo>`
+* Tell me the last `<x>` commits on `<repo>`
+* Get the last `<x>` commits on `<repo>`for me
+* Display the last `<x>` commits on `<repo>`
+*  `<repo>`'s last `<x>` commits are what
+* Tell me `<repos>`'s last `<x>` commits 
+* Represent `<repos>`'s last `<x>` commits for me
 
 ---
 ## [User's last commit on a repository](#user-last-commit-on-repository)
