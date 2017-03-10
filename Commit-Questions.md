@@ -1,9 +1,9 @@
 * [Last commit on a repository](#last-commit-on-repository)
-* [Last x commits on a repository](#last-x-commits-on-repository)
+* [Last commits on a repository](#last-commits-on-repository)
 * [User's last commit on a repository](#users-last-commit-on-repository)
 * [Time of user's last commit on a repository](#time-users-last-commit-repository)
 * [Number of commits by user on repo](#number-commits-user-repo)
-* [User's last x commits](#users-last-x-commits)
+* [User's last commits](#users-last-commits)
 * [Last person to commit on a repository](#last-person-to-commit-on-repository)
 
 ---
@@ -32,7 +32,7 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 
 ---
 
-## [Last x commits on a repository](#Last-x-commits-on-repository)
+## [Last commits on a repository](#Last-commits-on-repository)
 **Intent Name:** 'lastNumberOfCommitsOnRepo'  
 **Entities involved:** 'number', 'repoOwner', 'repoName'  
 **GitHub Code:**
@@ -125,7 +125,7 @@ gitbotResponse = ($"{user} has made {total} commits on {repoOwner}/{repoName}.")
 
 ---
 
-## [User's last x commits](#users-last-x-commits)
+## [User's last commits](#users-last-commits)
 **Intent Name:** 'lastNumberOfCommitsByUser'  
 **Entities involved:** 'user', 'number' 
 **GitHub Code:**
