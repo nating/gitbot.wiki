@@ -1,4 +1,5 @@
 * [Number of contributors on a repository](#repository-contributor-count)
+* [Number of files in a repository](#repository-files-count)
   
 ---
 
@@ -20,10 +21,37 @@ else
 * What is the amount of contributors on `<repo>`?
 * Give me number of contributors on `<repo>`
 * Tell me the number of contributors on `<repo>`
-* Get the number of contributors on `<repo>` for me
+* Get the number of contributors on `<repo>`
 * Display the number of contributors on `<repo>`
 * amount of contributors on `<repo>`? 
 * Show me number of contributors on `<repo>`
-* How many contributors on `<repo>`
+* How much contributors on `<repo>`
+
+---
+
+## [Number of files in a repository](#repository-files-count)
+
+**Intent Name:** 'numberOfFilesInRepo'  
+**Entities involved:** 'repository'  
+**GitHub Code:**
+```
+if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+var contents = await github.Repository.Content.GetAllContents(repoOwner, repoName);
+if (contents.Count > 1)
+          gitbotResponse = ($"There are {contents.Count} files in {repoName} repo.");
+else
+          gitbotResponse = ($"There is {contents.Count} file in {repoName} repo.");  
+```
+**Unique Utterances**
+* How many files are in the `<repo>`?
+* number files `<repo>`
+* What is the amount of files in the `<repo>`?
+* Give me number of files in the `<repo>`
+* Tell me the number of files in the `<repo>`
+* Get the number of files in the `<repo>` 
+* Display the number of files in the `<repo>`
+* amount of files in the `<repo>`? 
+* Show me number of files in the `<repo>`
+* What is the count of files in the `<repo>`?
 
 ---
