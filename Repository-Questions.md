@@ -60,7 +60,7 @@ else
 ## [Number of watchers in a repository](#repository-watchers-count)
 
 **Intent Name:** 'noOfWatchersOfRepo' 
-**Entities involved:** 'repository'  
+**Entities involved:** 'repository' 
 **GitHub Code:**
 ```
 if (user == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a user."); break; }
