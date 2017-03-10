@@ -8,7 +8,7 @@
 
 ---
 
-## [Last commit on a repository](#last-commit-on-repository)
+## [Last commit on repository](#last-commit-on-repository)
 
 **Intent Name:** 'lastCommitOnRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
