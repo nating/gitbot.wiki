@@ -4,15 +4,16 @@ To help keep track of all of the different questions that GitBot understands, we
 
 Each message sent to GitBot is sent to LUIS to decode what the intent of the message is, and what are the entities in the message. For each different intent that GitBot can handle, LUIS is taught the different unique utterances that the question can be posed with. This means that whatever way you ask GitBot for your information, he'll know what you mean!  
 
-|**What GitBot knows**|
-|---|
-||
+## What GitBot Knows
+
 |**Repositories**|
+|---|
 |[Number of contributors on a repository](https://github.com/nating/gitbot/wiki/Repository-Questions)|
 |[Number of files in a repository](https://github.com/nating/gitbot/wiki/Repository-Questions)|
 |[Number of users watching a repository](https://github.com/nating/gitbot/wiki/Repository-Questions)|
-| |
+
 |**Commits**|
+|---|
 |[Last commit on a repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
 |[Time of last commit on a repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
 |[Number of commits on a repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
@@ -22,11 +23,13 @@ Each message sent to GitBot is sent to LUIS to decode what the intent of the mes
 |[Number of commits by a user on a repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
 |[Last number of commits by a user on a repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
 |[Last person to commit on repository](https://github.com/nating/gitbot/wiki/Commit-Questions#)|
-||
+
 |**Issues**|
+|---|
 |[Number of issues a repository has](https://github.com/nating/gitbot/wiki/Issue-Questions#repository-issue-count)|
-||
+
 |**Users**|
+|---|
 |[Users biography](https://github.com/nating/gitbot/wiki/User-Questions#users-biography)|
 |[Users email address](https://github.com/nating/gitbot/wiki/User-Questions#users-email-address)|
 |[Number of users following a user](https://github.com/nating/gitbot/wiki/User-Questions#users-follower-count)|
