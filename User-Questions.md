@@ -4,6 +4,7 @@
 * [User's Following Count](#users-following-count)
 * [User's Location](#users-location)
 * [User's Name](#users-name)
+* [User's Repositories](#users-repositories)
 * [User's Repository Count](#users-repository-count)
   
 ---
@@ -153,6 +154,32 @@ var gitbotResponse = ($"{user}'s real name is \"{u.Name}\".");
 * Show me `<user>`'s name
 * Get me the name `<user>`
 * Tell me `<user>`'s name
+
+---
+
+## [User's Repositories](#users-repositories)
+
+**Intent Name:** 'usersRepositories'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var repos = await github.Repository.GetAllForUser(user);
+gitbotResponse = ($"Here are {user}'s repositories:\n");
+for (int i=0;i<repos.count;i++){
+   gitbotResponse += ($"\"{repos.ElementAt(i).Name}\"\n");
+}
+```
+**Unique Utterances**
+* List `<user>`'s repositories.
+* What are `<user>`'s repos?
+* Show me `<user>`'s repositories?
+* Repositories of `<user>`
+* `<user>` repos
+* repos `<user>`
+* Repos owned by `<user>`
+* All of the repositories that are by `<user>`
+* Each repo from `<user>`
 
 ---
 
