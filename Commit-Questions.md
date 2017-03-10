@@ -2,7 +2,7 @@
 * [Last commits on a repository](#last-commits-on-a-repository)
 * [User's last commit on a repository](#users-last-commit-on-a-repository)
 * [Time of user's last commit on a repository](#time-of-users-last-commit-on-a-repository)
-* [Number of commits by user on a repository](#number-of-commits-by-a-user-on-a-repository)
+* [Number of commits by user on a repository](#number-of-commits-by-user-on-a-repository)
 * [User's last commits](#users-last-commits)
 * [Last person to commit on a repository](#last-person-to-commit-on-a-repository)
 
