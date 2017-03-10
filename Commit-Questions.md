@@ -101,7 +101,7 @@ gitbotResponse = ($"{time} is when {user} last made a commit on {repoOwner}/{rep
 
 ---
 
-## [Number of commits by user on repo](#number-commits-user-repo)
+## [Number of commits by user on a repository](#number-of-commits-by-user-on-a-repository)
 **Intent Name:** 'numberOfCommitsByUserOnRepo'  
 **Entities involved:** 'user', 'repoName', 'repoOwner'  
 **GitHub Code:**
