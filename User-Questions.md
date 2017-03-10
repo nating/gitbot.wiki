@@ -6,6 +6,7 @@
 * [User's Name](#users-name)
 * [User's Repositories](#users-repositories)
 * [User's Repository Count](#users-repository-count)
+* [User's Stars Count](#users-stars-count)
   
 ---
 
@@ -203,3 +204,27 @@ var gitbotResponse = ($"{user} has {repos.count} repositories.");
 * The amount of repos by `<user>`
 * `<user>` has made how many repos?
 * `<user>`'s got what number of repos?
+
+---
+
+## [User's Stars Count](#users-stars-count)
+
+**Intent Name:** 'usersStarsCount'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+var gitbotResponse = ($"{user} is following {u.Following} users.");
+```  
+**Unique Utterances**
+* How many has `<user>` starred?
+* How many repos are starred by `<user>`?
+* How many repos has `<user>` starred?
+* `<user>` has starred what number of repositories?
+* Number that `<user>` starred?
+* Amount that are starred by `<user>`
+* Tell me the number of repos that `<user>` has starred.
+* Get me the number of that have been starred by `<user>`.
+* `<user>` starred how many?
+* `<user>` stars number
