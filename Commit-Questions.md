@@ -1,4 +1,5 @@
 * [Last commit on a repository](#last-commit-on-repository)
+* [User's last commit on a repository](#user-last-commit-on-repository)
 * [Time of the user's last commit on repo ](#time-users-last-commit-repo)
 * [Number of commits by user on repo ](#number-commits-user-repo)
 * [User's last x commits](#User-last-x-commits)
@@ -27,6 +28,29 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 * commit of `<repo>` the last time 
 * give me `<repo>`'s last commit
 * represent the last commit of `<repo>`
+
+---
+## [User's last commit on a repository](#user-last-commit-on-repository)
+
+**Intent Name:** 'lastCommit'  
+**Entities involved:** 'commit'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var commit = "";
+gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was: {commit}");
+```  
+**Unique Utterances**
+* What was `<user>`’s last commit on `<repo>`?
+* the last commit `<repo>` by `<user>`
+* `<user>`'s last commit of `<repo>` is what
+* Show me `<user>`'s last commit of `<repo>`
+* Tell me the last commit of `<repo>` of `<user>`
+* Get the last commit of `<repo>` by `<user>` for me
+* Display `<user>`'s last commit of `<repo>`
+* `<user>`'s last commit of `<repo>` the last time 
+* give me `<repo>`'s last commit which created by `<user>`
+* What was the last commit on `<repo>` made by `<user>`?
 
 ---
 
