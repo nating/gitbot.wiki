@@ -167,7 +167,7 @@ var gitbotResponse = ($"{user}'s real name is \"{u.Name}\".");
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
 var u = await github.User.Get(user);
-gitbotResponse = ($"Here's a link to {user}'s profile: {u.Url}");
+gitbotResponse = ($"Here's a link to {user}'s profile: {u.HtmlUrl}");
 ```
 **Unique Utterances**
 * `<user>`
