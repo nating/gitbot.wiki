@@ -3,7 +3,7 @@
 * [User's last commit on a repository](#users-last-commit-on-repository)
 * [Time of user's last commit on a repository](#time-users-last-commit-repository)
 * [Number of commits by user on repo](#number-commits-user-repo)
-* [User's last x commits](#Users-last-x-commits)
+* [User's last x commits](#users-last-x-commits)
 * [Last person to commit on a repository](#last-person-to-commit-on-repository)
 
 ---
@@ -125,7 +125,7 @@ gitbotResponse = ($"{user} has made {total} commits on {repoOwner}/{repoName}.")
 
 ---
 
-## [User's last x commits](#User-last-x-commits)
+## [User's last x commits](#users-last-x-commits)
 **Intent Name:** 'lastNumberOfCommitsByUser'  
 **Entities involved:** 'user', 'number' 
 **GitHub Code:**
