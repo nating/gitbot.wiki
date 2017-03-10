@@ -1,4 +1,4 @@
-* [Last commit on a repository](#last-commit-repository)
+* [Last commit on a repository](#last-commit-on-repository)
 * [Last commits on a repository](#last-commits-on-repository)
 * [User's last commit on a repository](#users-last-commit-on-repository)
 * [Time of user's last commit on a repository](#time-users-last-commit-repository)
@@ -8,7 +8,7 @@
 
 ---
 
-## [Last commit on a repository](#last-commit-repository)
+## [Last commit on a repository](#last-commit-on-repository)
 
 **Intent Name:** 'lastCommitOnRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
