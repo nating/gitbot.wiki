@@ -4,6 +4,7 @@
 * [User's Following Count](#users-following-count)
 * [User's Location](#users-location)
 * [User's Name](#users-name)
+* [User's Profile link](#users-profile-link)
 * [User's Repositories](#users-repositories)
 * [User's Repository Count](#users-repository-count)
 * [User's Stars Count](#users-stars-count)
@@ -158,6 +159,30 @@ var gitbotResponse = ($"{user}'s real name is \"{u.Name}\".");
 
 ---
 
+## [User's Profile link](#users-profile-link)
+
+**Intent Name:** 'usersProfileLink'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var u = await github.User.Get(user);
+gitbotResponse = ($"Here's a link to {user}'s profile: {u.Url}");
+```
+**Unique Utterances**
+* `<user>`
+* Show me `<user>`
+* Give me `<user>`'s profile
+* What's the link to `<user>`
+* `<user>` profile
+* `<user>` page
+* Profile `<user>`
+* Link for `<user>`
+* Get `<user>`
+* Where can I find `<user>`
+* Where's `<user>`
+
+---
 ## [User's Repositories](#users-repositories)
 
 **Intent Name:** 'usersRepositories'  
