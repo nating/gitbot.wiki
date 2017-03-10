@@ -8,9 +8,7 @@
 **Entities involved:** none  
 **GitHub Code:**
 ```
-var github = new GitHubClient(new ProductHeaderValue("GitBot"));
-var u = await github.User.Get(user);
-var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
+gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere's the type of questions that you can ask me: https://github.com/nating/gitbot/wiki/Questions");
 ```  
 **Unique Utterances**
 * Help
