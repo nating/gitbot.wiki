@@ -4,6 +4,7 @@
 * [User's Following Count](#users-following-count)
 * [User's Location](#users-location)
 * [User's Name](#users-name)
+* [User's Repository Count](#users-repository-count)
   
 ---
 
@@ -152,3 +153,26 @@ var gitbotResponse = ($"{user}'s real name is \"{u.Name}\".");
 * Show me `<user>`'s name
 * Get me the name `<user>`
 * Tell me `<user>`'s name
+
+---
+
+## [User's Repository Count](#users-repository-count)
+
+**Intent Name:** 'usersRepositoryCount'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var repos = await github.Repository.GetAllForUser(user);
+var gitbotResponse = ($"{user} has {repos.count} repositories.");
+```
+**Unique Utterances**
+* How many repos does `<user>` have?
+* What is the number of repositories that`<user>`'s owns?
+* `<user>` has how many repositories?
+* Number of `<user>`'s repos?
+* repo count for `<user>`
+* `<user>` repo count
+* The amount of repos by `<user>`
+* `<user>` has made how many repos?
+* `<user>`'s got what number of repos?
