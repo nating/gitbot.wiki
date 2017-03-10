@@ -206,6 +206,7 @@ for (int i=0;i<repos.count;i++){
 * Repos owned by `<user>`
 * All of the repositories that are by `<user>`
 * Each repo from `<user>`
+* All `<user>` repos
 
 ---
 
