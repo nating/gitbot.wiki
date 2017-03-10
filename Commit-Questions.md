@@ -32,7 +32,7 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 
 ---
 
-## [Last commits on a repository](#Last-commits-on-repository)
+## [Last commits on a repository](#last-commits-on-repository)
 **Intent Name:** 'lastNumberOfCommitsOnRepo'  
 **Entities involved:** 'number', 'repoOwner', 'repoName'  
 **GitHub Code:**
@@ -78,7 +78,7 @@ gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was
 
 ---
 
-## [Time of the user's last commit on repo ](#time-users-last-commit-repo)
+## [Time of user's last commit on a repository](#time-of-users-last-commit-on-a-repository)
 
 **Intent Name:** 'timeOfUsersLastCommitOnRepo'  
 **Entities involved:** 'user', 'repoOwner', 'repoName'
@@ -86,7 +86,7 @@ gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
 var time = "";
-gitbotResponse = ($"{time} is when {user} last commited on {repoOwner}/{repoName}.");
+gitbotResponse = ($"{time} is when {user} last made a commit on {repoOwner}/{repoName}.");
 ```
 **Unique Utterances**
 * When was `<user>`’s last commit on `<repo>`?	
