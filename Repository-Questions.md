@@ -65,11 +65,12 @@ else
 
 ## [Repository's link](#repositorys-link)
 
-**Intent Name:** 'repositorysLink'  
+**Intent Name:** 'linkToRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
-gitbotResponse = ($"Here's a link to {repoOwner}/{repoName}: https://github.com/{repoOwner}/{repoName}");
+var repo = await github.Repository.Get(repoOwner, repoName);
+gitbotResponse = ($"Here is the link to {repoOwner}/{repoName}: {repo.HtmlUrl}");
 ```
 **Unique Utterances**
 * `<repo>`
