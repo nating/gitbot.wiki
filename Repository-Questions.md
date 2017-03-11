@@ -1,5 +1,6 @@
 * [Repository's Contributor Count](#repositorys-contributor-count)
 * [Repository's File Count](#repositorys-file-count)
+* [Repository's Link](#repositorys-link)
 * [Repository's Watcher Count](#repositorys-watcher-count)
  
 ---
@@ -59,6 +60,29 @@ else
 * Amount of files in `<repo>`? 
 * Show me number of files in `<repo>`
 * What is the count of files in `<repo>`?
+
+---
+
+## [Repository's link](#repositorys-link)
+
+**Intent Name:** 'repositorysLink'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+gitbotResponse = ($"Here's a link to {repoOwner}/{repoName}: https://github.com/{repoOwner}/{repoName}");
+```
+**Unique Utterances**
+* `<repo>`
+* Show me `<repo>`
+* Give me `<repo>`'s profile
+* What's the link to `<repo>`
+* `<repo>` profile
+* `<repo>` page
+* Profile `<repo>`
+* Link for `<repo>`
+* Get `<repo>`
+* Where can I find `<repo>`
+* Where's `<repo>`
 
 ---
 
