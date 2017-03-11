@@ -1,24 +1,26 @@
-* [Number of contributors on a repository](#repository-contributor-count)
-* [Number of files in a repository](#repository-files-count)
-* [Number of watchers in a repository](#repository-watchers-count)
+* [Repository's Contributor Count](#repositorys-contributor-count)
+* [Repository's File Count](#repositorys-file-count)
+* [Repository's Watcher Count](#repositorys-watcher-count)
  
 ---
 
-## [Number of contributors on a repository](#repository-contributor-count)
+## [Repository's Contributor Count](#repositorys-contributor-count)
 
-**Intent Name:** 'numberOfContributorsOnARepo'  
-**Entities involved:** 'repository'  
+**Intent Name:** 'reposContributorCount'  
+**Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
-if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }                            var contributors = await github.Repository.GetAllContributors(repoOwner, repoName);
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var contributors = await github.Repository.GetAllContributors(repoOwner, repoName);
 if (contributors.Count > 1)
-         gitbotResponse = ($"There are {contributors.Count} contributors in {repoName} repo.");
+   gitbotResponse = ($"There are {contributors.Count} contributors in {repoName} repo.");
 else
-         gitbotResponse = ($"There is {contributors.Count} contributor in {repoName} repo.");
+   gitbotResponse = ($"There is {contributors.Count} contributor in {repoName} repo.");
 ```  
 **Unique Utterances**
 * How many contributors are on the `<repo>`?
 * Number contributors `<repo>`
+* Number contributing `<repo>`
 * What is the amount of contributors on `<repo>`?
 * Give me number of contributors on `<repo>`
 * Tell me the number of contributors on `<repo>`
@@ -26,57 +28,60 @@ else
 * Display the number of contributors on `<repo>`
 * Amount of contributors on `<repo>`? 
 * Show me number of contributors on `<repo>`
-* How much contributors on `<repo>`
+* How much contributors on `<repo>`?
+* How many contributors does `<repo>` have?
+* How many people contribute to `<repo>`?
+* How many users are contributing on `<repo>`?
 
 ---
 
-## [Number of files in a repository](#repository-files-count)
+## [Repository's File Count](#repositorys-file-count)
 
-**Intent Name:** 'numberOfFilesInRepo'  
-**Entities involved:** 'repository'  
+**Intent Name:** 'reposFileCount'  
+**Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
-if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
 var contents = await github.Repository.Content.GetAllContents(repoOwner, repoName);
 if (contents.Count > 1)
-          gitbotResponse = ($"There are {contents.Count} files in {repoName} repo.");
+   gitbotResponse = ($"There are {contents.Count} files in {repoName} repo.");
 else
-          gitbotResponse = ($"There is {contents.Count} file in {repoName} repo.");  
+   gitbotResponse = ($"There is {contents.Count} file in {repoName} repo.");  
 ```
 **Unique Utterances**
-* How many files are in the `<repo>`?
+* How many files are in `<repo>`?
 * Number files `<repo>`
-* What is the amount of files in the `<repo>`?
-* Give me number of files in the `<repo>`
-* Tell me the number of files in the `<repo>`
-* Get the number of files in the `<repo>` 
-* Display the number of files in the `<repo>`
-* Amount of files in the `<repo>`? 
-* Show me number of files in the `<repo>`
-* What is the count of files in the `<repo>`?
+* What is the amount of files in `<repo>`?
+* Give me number of files in `<repo>`
+* Tell me the number of files in `<repo>`
+* Get the number of files in `<repo>` 
+* Display the number of files in `<repo>`
+* Amount of files in `<repo>`? 
+* Show me number of files in `<repo>`
+* What is the count of files in `<repo>`?
 
 ---
 
-## [Number of watchers in a repository](#repository-watchers-count)
+## [Repository's Watcher Count](#repositorys-watcher-count)
 
-**Intent Name:** 'numberOfWatchersOfRepo'  
-**Entities involved:** 'repository'  
+**Intent Name:** 'repositorysWatcherCount'  
+**Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
-if (user == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a user."); break; }
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
 var watchers = await github.Activity.Watching.GetAllWatchers(repoOwner, repoName);
 gitbotResponse = ($"Watchers are {watchers.Count}");
 ```
 **Unique Utterances**
-* How many wacthers are in the `<repo>`?
+* How many people are watching `<repo>`?
 * Number watchers `<repo>`
-* What is the amount of watchers in the `<repo>`?
-* Give me number of watchers in the `<repo>`
-* Tell me the number of watchers in the `<repo>`
-* Get the number of watchers in the `<repo>` 
-* Display the number of watchers in the `<repo>`
-* Amount of watchers in the `<repo>`? 
-* Show me number of watchers in the `<repo>`
-* What is the count of watchers in the `<repo>`?
+* What is the amount of watchers in `<repo>`?
+* Give me number of users watching `<repo>`
+* Tell me the number of people who watch `<repo>`
+* Get the number of watchers `<repo>` has 
+* Number of users who clicked watch on `<repo>`
+* Amount of watchers in `<repo>`? 
+* Show me number of watchers in `<repo>`
+* What is the count of watchers in `<repo>`?
 
 ---
