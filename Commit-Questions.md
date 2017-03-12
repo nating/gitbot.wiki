@@ -102,26 +102,31 @@ gitbotResponse = ($"{time} is when {user} last made a commit on {repoOwner}/{rep
 
 ---
 
-## [Time of last commit on a repository](#Time-of-last-commit-on-repository)
-**Intent Name:** 'lastNumberOfCommitsOnRepo'  
-**Entities involved:** 'number', 'repoOwner', 'repoName'  
+## [Time of last commit on a repository](#time-of-last-commit-on-repository)
+**Intent Name:** 'timeOfLastCommit'  
+**Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
-var commits = "";
-gitbotResponse = ($"Here are the last {number} commits on {repoOwner}/{repoName}:{commits}.");
+var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
+gitbotResponse = ($"The last commit on {repoOwner}/{repoName}/master was made at {commits.Commit.Committer.Date.TimeOfDay} on {commits.Commit.Committer.Date.Day}/{commits.Commit.Committer.Date.Month}/{commits.Commit.Committer.Date.Year}.");
 ```  
 **Unique Utterances**
-* What are the last `<number>` commits on `<repo>`?
-* The last `<number>` commits on `<repo>`
-*  `<repo>`'s last `<x>` commits
-* Show me the last `<x>` commits on `<repo>`
-* Tell me the last `<x>` commits on `<repo>`
-* Get the last `<x>` commits on `<repo>`for me
-* Display the last `<x>` commits on `<repo>`
-*  `<repo>`'s last `<x>` commits are what
-* Tell me `<repos>`'s last `<x>` commits 
-* Find `<repos>`'s last `<x>` commits for me
+* Tell me the time of the most recent commit on `<repo>`
+* Tell me the time of the latest commit on `<repo>`
+* Tell me the time of the last commit on `<repo>`
+* Tell me when the last commit on `<repo>` was
+* Most recent commit time on `<repo>`
+* What time was the most recent commit on `<repo>`?
+* What time was the last commit on `<repo>`?
+* What time was the latest commit on `<repo>`?
+* Get me the time of the most recent commit on `<repo>`
+* Get me the time of the last commit on `<repo>`
+* Time of latest commit on `<repo>`?
+* Time of last commit on `<repo>`
+* Latest commit time on `<repo>`
+* Last commit time on `<repo>`
+* When was the last commit on `<repo>`?
 
 ---
 
