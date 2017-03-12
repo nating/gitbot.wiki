@@ -3,6 +3,7 @@
 * [User's last commit on a repository](#users-last-commit-on-a-repository)
 * [Time of user's last commit on a repository](#time-of-users-last-commit-on-a-repository)
 * [Time of last commit on a repository](#time-of-last-commit-on-a-repository)
+* [Number of total commits on a repository](#total-commits-on-a-repository)
 * [Number of commits by user on a repository](#number-of-commits-by-user-on-a-repository)
 * [User's last commits](#users-last-commits)
 * [Last person to commit on a repository](#last-person-to-commit-on-a-repository)
@@ -142,6 +143,26 @@ gitbotResponse = ($"The last commit on {repoOwner}/{repoName}/master was made at
 * When was the last commit on `<repo>`?
 
 ---
+
+## [Number of total commits on a repository](#total-commits-on-a-repository)
+
+**Intent Name:** 'totalCommitsOnRepo'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var commits = await github.Repository.Commit.GetAll(repoOwner, repoName);
+gitbotResponse = ($"There has been {commits.Count} commits on {repoOwner}/{repoName}.");
+```  
+**Unique Utterances**
+* Total commits on `<repo>`
+* Total number of commits on `<repo>`
+* How many commits are on `<repo>`?
+* How many commits on `<repo>`?
+* How many total commits on `<repo>`?
+
+---
+
 
 ## [Number of commits by user on a repository](#number-of-commits-by-user-on-a-repository)
 **Intent Name:** 'numberOfCommitsByUserOnRepo'  
