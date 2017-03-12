@@ -2,6 +2,7 @@
 * [Last commits on a repository](#last-commits-on-a-repository)
 * [User's last commit on a repository](#users-last-commit-on-a-repository)
 * [Time of user's last commit on a repository](#time-of-users-last-commit-on-a-repository)
+* [Time of last commit on a repository](#time-of-last-commit-on-a-repository)
 * [Number of commits by user on a repository](#number-of-commits-by-user-on-a-repository)
 * [User's last commits](#users-last-commits)
 * [Last person to commit on a repository](#last-person-to-commit-on-a-repository)
@@ -98,6 +99,29 @@ gitbotResponse = ($"{time} is when {user} last made a commit on {repoOwner}/{rep
 * `<user>`’s last commit on `<repo>` is when
 * Get me the time of `<user>`’s last commit on `<repo>`
 * Tell me `<user>`'s last commit on `<repo>` is at what time
+
+---
+
+## [Time of last commit on a repository](#Time-of-last-commit-on-repository)
+**Intent Name:** 'lastNumberOfCommitsOnRepo'  
+**Entities involved:** 'number', 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+var commits = "";
+gitbotResponse = ($"Here are the last {number} commits on {repoOwner}/{repoName}:{commits}.");
+```  
+**Unique Utterances**
+* What are the last `<number>` commits on `<repo>`?
+* The last `<number>` commits on `<repo>`
+*  `<repo>`'s last `<x>` commits
+* Show me the last `<x>` commits on `<repo>`
+* Tell me the last `<x>` commits on `<repo>`
+* Get the last `<x>` commits on `<repo>`for me
+* Display the last `<x>` commits on `<repo>`
+*  `<repo>`'s last `<x>` commits are what
+* Tell me `<repos>`'s last `<x>` commits 
+* Find `<repos>`'s last `<x>` commits for me
 
 ---
 
