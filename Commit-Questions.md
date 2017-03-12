@@ -34,25 +34,38 @@ var commits = await github.Repository.Commit.Get(repoOwner, repoName, "master");
 ---
 
 ## [Last commits on a repository](#last-commits-on-repository)
-**Intent Name:** 'lastNumberOfCommitsOnRepo'  
+**Intent Name:** 'lastNCommits'  
 **Entities involved:** 'number', 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
-var commits = "";
-gitbotResponse = ($"Here are the last {number} commits on {repoOwner}/{repoName}:{commits}.");
+var commits = await github.Repository.Commit.GetAll(repoOwner, repoName);
+var noOfCommits = commits.Count;
+var previousCommits = "";
+var previousCommiter = "";
+for (int index = 0; index < number; index++){
+    previousCommits = commits.ElementAt(index).Commit.Message;
+    previousCommiter = commits.ElementAt(i).Commit.Author.Name;
+    gitbotResponse += ($"\nCommit #{noOfCommits - i} was by {previousCommiter}. \"{previousCommits}\" \n");
+}
+
 ```  
 **Unique Utterances**
 * What are the last `<number>` commits on `<repo>`?
+* Give me the last `<number>` commits on `<repo>`
+* What are the `<number>` most recent commits on `<repo>`?
+* `<number>` latest commits on `<repo>`
+* `<number>` last commits on `<repo>`
 * The last `<number>` commits on `<repo>`
-*  `<repo>`'s last `<x>` commits
-* Show me the last `<x>` commits on `<repo>`
-* Tell me the last `<x>` commits on `<repo>`
-* Get the last `<x>` commits on `<repo>`for me
-* Display the last `<x>` commits on `<repo>`
-*  `<repo>`'s last `<x>` commits are what
-* Tell me `<repos>`'s last `<x>` commits 
-* Find `<repos>`'s last `<x>` commits for me
+*  `<repo>`'s last `<number>` commits
+* Show me the last `<number>` commits on `<repo>`
+* Shoe me the `<number>` most recent commits on `<repo>`
+* Tell me the last `<number>` commits on `<repo>`
+* Get the last `<number>` commits on `<repo>`for me
+* Display the last `<number>` commits on `<repo>`
+*  `<repo>`'s last `<number>` commits are what
+* Tell me `<repos>`'s last `<number>` commits 
+* Find `<repos>`'s last `<number>` commits for me
 
 ---
 ## [User's last commit on a repository](#user-last-commit-on-repository)
