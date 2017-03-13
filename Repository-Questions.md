@@ -133,4 +133,5 @@ gitbotResponse = ($"There are {branch.Count} branches in the repository");
 * Display the number of branches on `<repo>`
 * Amount of branches on `<repo>`? 
 * How many branches does `<repo>` have?
+
 ---
