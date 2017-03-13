@@ -110,3 +110,27 @@ gitbotResponse = ($"Watchers are {watchers.Count}");
 * What is the count of watchers in `<repo>`?
 
 ---
+
+## [Number of branches in repo](#Number-Branches-Repo)
+
+**Intent Name:** 'reposBranchCount'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+var branch = await github.Repository.Branch.GetAll(repoOwner, repoName);
+gitbotResponse = ($"There are {branch.Count} branches in the repository");
+```  
+**Unique Utterances**
+* How many branches in `<repo>`?
+* Number of branches `<repo>`
+* Number branches inside `<repo>`
+* What is the amount of branches on `<repo>`?
+* Give me number of branches on `<repo>`
+* Tell me the number of branches on `<repo>`
+* Get the number of branches on `<repo>`
+* Display the number of branches on `<repo>`
+* Amount of branches on `<repo>`? 
+* How many branches does `<repo>` have?
+---
