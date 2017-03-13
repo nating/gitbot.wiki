@@ -3,7 +3,7 @@
 * [Repository's Link](#repositorys-link)
 * [Repository's Watcher Count](#repositorys-watcher-count)
 * [Repository's Number of branches](#Number-Branches-Repo) 
-* [Repository's forks count](#Number-forks-Repo)
+
 ---
 
 ## [Repository's Contributor Count](#repositorys-contributor-count)
