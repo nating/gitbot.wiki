@@ -2,7 +2,7 @@
 * [Repository's File Count](#repositorys-file-count)
 * [Repository's Link](#repositorys-link)
 * [Repository's Watcher Count](#repositorys-watcher-count)
- 
+* [Number of branches in repo](#Number-Branches-Repo) 
 ---
 
 ## [Repository's Contributor Count](#repositorys-contributor-count)
