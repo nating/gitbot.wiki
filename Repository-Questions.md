@@ -112,7 +112,7 @@ gitbotResponse = ($"Watchers are {watchers.Count}");
 
 ---
 
-## [Number of branches in repo](#Number-Branches-Repo)
+## [Repo's branches count](#Number-Branches-Repo)
 
 **Intent Name:** 'reposBranchCount'  
 **Entities involved:** 'repoOwner', 'repoName'  
@@ -134,5 +134,29 @@ gitbotResponse = ($"There are {branch.Count} branches in the repository");
 * Display the number of branches on `<repo>`
 * Amount of branches on `<repo>`? 
 * How many branches does `<repo>` have?
+
+---
+
+## [Repo's forks count](#Number-forks-Repo)
+
+**Intent Name:** 'reposBranchCount'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+gitbotResponse = ($"There are {fork.Count} defined for the repository");
+```  
+**Unique Utterances**
+* How many forks defined for <repo>?
+* How many times has the `<repo>` been copied
+* Number of times `<repo>` forked
+* The `<repo>` has been forked for how many times
+* Give me number of forked times of `<repo>`
+* Tell me the number of forked times on `<repo>`
+* Get the number of forked times on `<repo>`
+* Display `<repo>` has been copied for how many times
+* fork times `<repo>` 
+* How many times has `<repo>` been forked?
 
 ---
