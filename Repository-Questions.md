@@ -2,8 +2,8 @@
 * [Repository's File Count](#repositorys-file-count)
 * [Repository's Link](#repositorys-link)
 * [Repository's Watcher Count](#repositorys-watcher-count)
-* [Number of branches in repo](#Number-Branches-Repo) 
-
+* [Repository's Number of branches](#Number-Branches-Repo) 
+* [Repository's forks count](#Number-forks-Repo)
 ---
 
 ## [Repository's Contributor Count](#repositorys-contributor-count)
@@ -112,7 +112,7 @@ gitbotResponse = ($"Watchers are {watchers.Count}");
 
 ---
 
-## [Repo's branches count](#Number-Branches-Repo)
+## [Repository's Number of branches](#Number-Branches-Repo)
 
 **Intent Name:** 'reposBranchCount'  
 **Entities involved:** 'repoOwner', 'repoName'  
@@ -137,7 +137,7 @@ gitbotResponse = ($"There are {branch.Count} branches in the repository");
 
 ---
 
-## [Repo's forks count](#Number-forks-Repo)
+## [Repository's forks count](#Number-forks-Repo)
 
 **Intent Name:** 'reposBranchCount'  
 **Entities involved:** 'repoOwner', 'repoName'  
