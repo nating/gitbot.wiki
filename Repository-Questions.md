@@ -149,7 +149,7 @@ if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I
 gitbotResponse = ($"There are {fork.Count} defined for the repository");
 ```  
 **Unique Utterances**
-* How many forks defined for <repo>?
+* How many forks defined for `<repo>`?
 * How many times has the `<repo>` been copied
 * Number of times `<repo>` forked
 * The `<repo>` has been forked for how many times
