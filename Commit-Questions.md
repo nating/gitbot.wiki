@@ -97,7 +97,6 @@ gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was
 
 **Intent Name:** 'timeOfUsersLastCommitOnRepo'  
 **Entities involved:** 'user', 'repoOwner', 'repoName'
-
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
