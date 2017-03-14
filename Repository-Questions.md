@@ -140,7 +140,7 @@ gitbotResponse = ($"There are {branch.Count} branches in the repository");
 
 ## [Repository's Forks Count](#number-forks-repo)
 
-**Intent Name:** 'reposBranchCount'  
+**Intent Name:** 'reposForkCount'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
