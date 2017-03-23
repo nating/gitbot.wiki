@@ -40,7 +40,7 @@ else
 
 ## [Repository's File Count](#repositorys-file-count)
 
-**Intent Name:** 'reposFileCount'  
+**Intent Name:** 'numberOfFilesInRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
@@ -91,7 +91,7 @@ gitbotResponse = ($"Here is the link to {repoOwner}/{repoName}: {repo.HtmlUrl}")
 
 ## [Repository's Watcher Count](#repositorys-watcher-count)
 
-**Intent Name:** 'repositorysWatcherCount'  
+**Intent Name:** 'noOfWatchersOfRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
@@ -115,7 +115,7 @@ gitbotResponse = ($"Watchers are {watchers.Count}");
 
 ## [Repository's Number of Branches](#number-branches-repo) 
 
-**Intent Name:** 'reposBranchCount'  
+**Intent Name:** 'noOfBranchesOfRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
@@ -140,7 +140,7 @@ gitbotResponse = ($"There are {branch.Count} branches in the repository");
 
 ## [Repository's Forks Count](#number-forks-repo)
 
-**Intent Name:** 'reposForkCount'  
+**Intent Name:** 'noOfForksOfRepo'  
 **Entities involved:** 'repoOwner', 'repoName'  
 **GitHub Code:**
 ```
