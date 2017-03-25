@@ -1,3 +1,5 @@
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/talking-to-gitbot.png" width="600">
+
 To talk to GitBot, just initiate a conversation with him on one of the supported platforms. The easiest way to get communicate with him is to message him with whatever you are used to!
 
 Here are the supported platforms:
