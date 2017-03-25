@@ -14,18 +14,18 @@ Here are the supported platforms:
 ### [Web](#web)
 You can talk to GitBot on the web [here](https://nating.github.io/gitbot)!
 
-* [Facebook Messenger](#facebook-messenger)
+## [Facebook Messenger](#facebook-messenger)
 You can't talk to GitBot on Facebook Messenger just yet (Come back in a few hours...)
 
-* [SMS](#sms)
+## [SMS](#sms)
 You can't text to GitBot just yet (Come back in a few hours...)
 
-* [Email](#email)
+## [Email](#email)
 You can't email GitBot just yet (Come back in a few hours...)
 
-* [Skype](#skype)
+## [Skype](#skype)
 You can't talk to GitBot on Skype just yet (Come back in a few hours...)
 
-* [Slack](#slack)
+## [Slack](#slack)
 You can't talk to GitBot on Slack just yet (Come back in a few hours...)
 
