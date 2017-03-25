@@ -8,4 +8,4 @@ If there is a question you would like GitBot to be able to deal with you should 
 * The C# code to query GitHub from GitBot
 * As many unique utterances of the question as possible (Minimum of 10)
 
-Email your question to nanosoft2017@outlook.com.
+Please submit you're question as an issue on GitBot's repository.
