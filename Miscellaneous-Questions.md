@@ -1,5 +1,5 @@
 * [Help!](#help)
-* [Hello](#hello)
+* [Greeting](#greeting)
 * [Thank you](#thank-you)
 * [How are you?](#how-are-you)
 
@@ -28,17 +28,26 @@ gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere
 
 ---
 
-## [Hello](#hello)
+## [Greeting](#greeting)
 
-**Intent Name:** 'hello'  
+**Intent Name:** 'greeting'  
 **Entities involved:** none  
 **GitHub Code:**
 ```
-<tbw>
+gitbotResponse = ("Hey!");
 ```  
 **Unique Utterances**
-* Help
-* Help me
+* Hey
+* Hi
+* Hello
+* Howdy
+* Whatsup?
+* Good day
+* Good evening
+* Good morning
+* Long time no see
+* Yo
+* Sup
 
 ---
 
@@ -48,11 +57,22 @@ gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere
 **Entities involved:** none  
 **GitHub Code:**
 ```
-<tbw>
+gitbotResponse = ("No problem!");
 ```  
 **Unique Utterances**
-* Help
-* Help me
+* Thank you GitBot
+* Thanks GitBot
+* Cheers GitBot
+* Thanks a mil
+* Thanks so much
+* Thank you very much
+* Cheers
+* Ta
+* Thank you
+* Many thanks
+* I appreciate that
+* How can I ever thank you enough?
+* I am eternally grateful for what you have done for me
 
 ---
 
@@ -62,8 +82,15 @@ gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere
 **Entities involved:** none  
 **GitHub Code:**
 ```
-<tbw>
+gitbotResponse = ("I'm good thanks!");
 ```  
 **Unique Utterances**
-* Help
-* Help me
+* How are you?
+* How's it going?
+* Are you well?
+* How do you do?
+* You good?
+* Hope you're doing alright
+* All well?
+* Status?
+* Current mood?
