@@ -1,13 +1,11 @@
-* [Help](#help)
-* [Help](#help)
-* [Help](#help)
-Hello	✅	✅	❌
-Thank you	✅	✅	❌
-How are you?	✅	✅	❌  
+* [Help!](#help)
+* [Hello](#hello)
+* [Thank you](#thank-you)
+* [How are you?](#how-are-you)
 
 ---
 
-## [Help](#help)
+## [Help!](#help)
 
 **Intent Name:** 'help'  
 **Entities involved:** none  
@@ -29,3 +27,43 @@ gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere
 * What's the story here?
 
 ---
+
+## [Hello](#hello)
+
+**Intent Name:** 'hello'  
+**Entities involved:** none  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* Help
+* Help me
+
+---
+
+## [Thank-you](#thank-you)
+
+**Intent Name:** 'thankYou'  
+**Entities involved:** none  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* Help
+* Help me
+
+---
+
+## [How-are-you?](#how-are-you)
+
+**Intent Name:** 'howAreYou'  
+**Entities involved:** none  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* Help
+* Help me
