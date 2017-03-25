@@ -1,3 +1,5 @@
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/contributing.png" width="600">
+
 We are always trying to teach GitBot more so that he can be as helpful as possible.  
 If there is a question you would like GitBot to be able to deal with you should propose it with:
 * The question
