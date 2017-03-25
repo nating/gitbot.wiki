@@ -9,9 +9,9 @@ Here are the supported platforms:
 * [Skype](#skype)
 * [SMS](#sms)
 
-## Supported Platforms
+# Supported Platforms
 
-### [Web](#web)
+## [Web](#web)
 You can talk to GitBot on the web [here](https://nating.github.io/gitbot)!
 
 ## [Facebook Messenger](#facebook-messenger)
