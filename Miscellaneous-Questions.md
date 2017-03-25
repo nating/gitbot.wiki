@@ -1,30 +1,30 @@
-* [Help!](#help)
+* [Compliment](#compliment)
 * [Greeting](#greeting)
-* [Thank you](#thank-you)
+* [Help!](#help)
 * [How are you?](#how-are-you)
+* [Thank you](#thank-you)
 
 ---
 
-## [Help!](#help)
+## [Compliment](#compliment)
 
-**Intent Name:** 'help'  
+**Intent Name:** 'compliment'  
 **Entities involved:** none  
 **GitHub Code:**
 ```
-gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere's the type of questions that you can ask me: https://github.com/nating/gitbot/wiki/Questions");
+gitbotResponse = ("Thank you!");
 ```  
 **Unique Utterances**
-* Help
-* Help me
-* What can you do?
-* Show me your questions
-* What do you know?
-* Give me some help
-* What are your abilities?
-* Show me the way
-* What is this?
-* How does this work?
-* What's the story here?
+* Awesome
+* Sweet
+* Cool
+* Quality Stuff
+* Coola Boola
+* That's class
+* Great stuff
+* Nice
+* Nice Job
+* Legend
 
 ---
 
@@ -51,6 +51,50 @@ gitbotResponse = ("Hey!");
 
 ---
 
+## [Help!](#help)
+
+**Intent Name:** 'help'  
+**Entities involved:** none  
+**GitHub Code:**
+```
+gitbotResponse = ($"You can ask me anything about information on GitHub!  \nHere's the type of questions that you can ask me: https://github.com/nating/gitbot/wiki/Questions");
+```  
+**Unique Utterances**
+* Help
+* Help me
+* What can you do?
+* Show me your questions
+* What do you know?
+* Give me some help
+* What are your abilities?
+* Show me the way
+* What is this?
+* How does this work?
+* What's the story here?
+
+---
+
+## [How are you?](#how-are-you)
+
+**Intent Name:** 'howAreYou'  
+**Entities involved:** none  
+**GitHub Code:**
+```
+gitbotResponse = ("I'm good thanks!");
+```  
+**Unique Utterances**
+* How are you?
+* How's it going?
+* Are you well?
+* How do you do?
+* You good?
+* Hope you're doing alright
+* All well?
+* Status?
+* Current mood?
+
+---
+
 ## [Thank you](#thank-you)
 
 **Intent Name:** 'thankYou'  
@@ -73,24 +117,3 @@ gitbotResponse = ("No problem!");
 * I appreciate that
 * How can I ever thank you enough?
 * I am eternally grateful for what you have done for me
-
----
-
-## [How are you?](#how-are-you)
-
-**Intent Name:** 'howAreYou'  
-**Entities involved:** none  
-**GitHub Code:**
-```
-gitbotResponse = ("I'm good thanks!");
-```  
-**Unique Utterances**
-* How are you?
-* How's it going?
-* Are you well?
-* How do you do?
-* You good?
-* Hope you're doing alright
-* All well?
-* Status?
-* Current mood?
