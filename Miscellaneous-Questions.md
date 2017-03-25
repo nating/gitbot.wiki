@@ -1,5 +1,10 @@
 * [Help](#help)
-  
+* [Help](#help)
+* [Help](#help)
+Hello	✅	✅	❌
+Thank you	✅	✅	❌
+How are you?	✅	✅	❌  
+
 ---
 
 ## [Help](#help)
