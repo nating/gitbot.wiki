@@ -1,3 +1,5 @@
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/questioned-gitbot.png" width="600">
+
 GitBot can answer a lot of questions about GitHub, posed in a lot of ways.  
 
 To help keep track of all of the different questions that GitBot understands, we have split them up into topics here in the Wiki.
