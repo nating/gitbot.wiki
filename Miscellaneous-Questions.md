@@ -51,7 +51,7 @@ gitbotResponse = ("Hey!");
 
 ---
 
-## [Thank-you](#thank-you)
+## [Thank you](#thank-you)
 
 **Intent Name:** 'thankYou'  
 **Entities involved:** none  
@@ -76,7 +76,7 @@ gitbotResponse = ("No problem!");
 
 ---
 
-## [How-are-you?](#how-are-you)
+## [How are you?](#how-are-you)
 
 **Intent Name:** 'howAreYou'  
 **Entities involved:** none  
