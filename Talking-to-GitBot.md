@@ -12,7 +12,10 @@ Here are the supported platforms:
 # Supported Platforms
 
 ## [Web](#web)
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/supported-platforms/web.png" width="800">
+
 You can talk to GitBot on the web [here](https://nating.github.io/gitbot)!
+
 
 ## [Facebook Messenger](#facebook-messenger)
 You can't talk to GitBot on Facebook Messenger just yet (Come back in a few hours...)
