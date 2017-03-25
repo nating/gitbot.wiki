@@ -1,4 +1,4 @@
-<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/gitbot-book.png" width="400">
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/gitbot-book.png" width="600">
 
 Welcome to the GitBot wiki!
 
