@@ -1,12 +1,86 @@
+* [Contributor who commits earliest](#contributor-who-commits-earliest)
+* [Contributor who commits latest](#contributor-who-commits-latest)
+* [Contributor with Least Commits](#contributor-with-least-commits)
+* [Contributor with Most Commits](#contributor-with-most-commits)
+* [Repository's Average Commit time](#repositorys-average-commit-time)
 * [Repository's Contributor Count](#repositorys-contributor-count)
 * [Repository's File Count](#repositorys-file-count)
-* [Repository's Link](#repositorys-link)
-* [Repository's Watcher Count](#repositorys-watcher-count)
-* [Repository's Number of Branches](#number-branches-repo) 
 * [Repository's Forks Count](#number-forks-repo)
+* [Repository's Link](#repositorys-link)
+* [Repository's Number of Branches](#repositorys-number-of-branches) 
+* [Repository's Watcher Count](#repositorys-watcher-count)
 
 ---
 
+## [Contributor who commits earliest](#contributor-who-commits-earliest)
+
+**Intent Name:** 'reposEarliestCommitter'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* How many contributors are on the `<repo>`?
+* Number contributors `<repo>`
+
+---
+
+## [Contributor who commits latest](#contributor-who-commits-latest)
+
+**Intent Name:** 'reposLatestCommitter'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* How many contributors are on the `<repo>`?
+* Number contributors `<repo>`
+
+---
+
+## [Contributor with Least Commits](#contributor-with-least-commits)
+
+**Intent Name:** 'contributorWithLeastCommits'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* How many contributors are on the `<repo>`?
+* Number contributors `<repo>`
+
+---
+
+## [Contributor with Most Commits](#contributor-with-most-commits)
+
+**Intent Name:** 'contributorWithMostCommits'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* How many contributors are on the `<repo>`?
+* Number contributors `<repo>`
+
+---
+
+## [Repository's Average Commit time](#repositorys-average-commit-time)
+
+**Intent Name:** 'reposAverageCommitTime'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* How many contributors are on the `<repo>`?
+* Number contributors `<repo>`
+
+---
 ## [Repository's Contributor Count](#repositorys-contributor-count)
 
 **Intent Name:** 'reposContributorCount'  
