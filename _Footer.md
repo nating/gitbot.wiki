@@ -1,0 +1,1 @@
+If you want to get in touch with us about GitBot, you can send an email to nanosoft2017@outlook.com
