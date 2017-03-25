@@ -5,6 +5,7 @@
 -[Commits](https://github.com/nating/gitbot/wiki/Commit-Questions)  
 -[Issues](https://github.com/nating/gitbot/wiki/Issue-Questions)  
 -[Users](https://github.com/nating/gitbot/wiki/User-Questions)  
--[Miscellaneous](https://github.com/nating/gitbot/wiki/Miscellaneous-Questions)  
+-[Miscellaneous](https://github.com/nating/gitbot/wiki/Miscellaneous-Questions)   
+[**How he works**](https://github.com/nating/gitbot/wiki/How-he-works)  
 [**Contributing**](https://github.com/nating/gitbot/wiki/Contributing)  
 
