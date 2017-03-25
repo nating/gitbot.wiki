@@ -1,4 +1,10 @@
+* [User's Account Creation Date](#users-account-creation-date)
+* [User's Average Commit Time](#users-average-commit-time)
 * [User's Biography](#users-biography)
+* [User's Commit Count](#users-commit-count)
+* [User's Commit Count Today](#users-commit-count-today)
+* [User's Commit Count Yesterday](#users-commit-count-yesterday)
+* [User's Commit Count over a time period](#users-commit-count-over-a-time-period)
 * [User's Email Address](#users-email-address)
 * [User's Follower Count](#users-follower-count)
 * [User's Following Count](#users-following-count)
@@ -8,6 +14,34 @@
 * [User's Repositories](#users-repositories)
 * [User's Repository Count](#users-repository-count)
 * [User's Stars Count](#users-stars-count)
+
+---
+
+## [User's Account Creation Date](#users-account-creation-date)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
+  
+---
+
+## [User's Average Commit Time](#users-average-commit-time)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
   
 ---
 
@@ -33,6 +67,62 @@ var gitbotResponse = ($"{user}'s bio is \"{u.Bio}\".");
 * Show me `<user>`'s biography
 * Get me the biography for `<user>`
 * Tell me what `<user>`'s biography is
+  
+---
+
+## [User's Commit Count](#users-commit-count)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
+  
+---
+
+## [User's Commit Count Today](#users-commit-count-today)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
+  
+---
+
+## [User's Commit Count Yesterday](#users-commit-count-yesterday)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
+  
+---
+
+## [User's Commit Count over a time period](#users-commit-count-over-a-time-period)
+
+**Intent Name:** 'usersBiography'  
+**Entities involved:** 'user'  
+**GitHub Code:**
+```
+<tbw>
+```  
+**Unique Utterances**
+* What is `<user>`'s bio?
+* What is the bio of `<user>`?
 
 ---
 
