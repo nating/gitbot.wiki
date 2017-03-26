@@ -8,4 +8,5 @@
 -[Miscellaneous](https://github.com/nating/gitbot/wiki/Miscellaneous-Questions)   
 [**How GitBot works**](https://github.com/nating/gitbot/wiki/How-GitBot-works)  
 [**Contributing**](https://github.com/nating/gitbot/wiki/Contributing)  
+[**Issues**](https://github.com/nating/gitbot/wiki/Issues)  
 
