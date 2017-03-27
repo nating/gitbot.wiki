@@ -76,8 +76,24 @@ for (int index = 0; index < number; index++){
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
-var commit = "";
-gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was: {commit}");
+ if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+                            try
+                            {
+                                var commits = await github.Repository.Commit.GetAll(repoOwner, repoName);
+                                int i = 0;
+                                while (!String.Equals(commits.ElementAt(i).Author.Login, user, StringComparison.Ordinal) && i < commits.Count)
+                                {
+                                    i++;
+                                }
+                                if (i != 0)
+                                    gitbotResponse = ($"The last commit by {user} was \"{commits.ElementAt(i).Commit.Message}\".");
+                                else
+                                    gitbotResponse = ($"{user} has no commits on {repoOwner}/{repoName}.");
+                            }
+                            catch
+                            {
+                                gitbotResponse = ("The user or repository entered is not valid.");
+                            }
 ```  
 **Unique Utterances**
 * What was `<user>`’s last commit on `<repo>`?
@@ -100,8 +116,24 @@ gitbotResponse = ($"The last commit made by {user} on {repoOwner}/{repoName} was
 **GitHub Code:**
 ```
 var github = new GitHubClient(new ProductHeaderValue("GitBot"));
-var time = "";
-gitbotResponse = ($"{time} is when {user} last made a commit on {repoOwner}/{repoName}.");
+if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+                            try
+                            {
+                                var commits = await github.Repository.Commit.GetAll(repoOwner, repoName);
+                                int i = 0;
+                                var u = await github.User.Get(user);
+                                var name = u.Name;
+                                while (!String.Equals(commits.ElementAt(i).Commit.Author.Name, name, StringComparison.Ordinal))
+                                    i++;
+                                if (i != 0)
+                                    gitbotResponse = ($"The last commit time by {user} was at {commits.ElementAt(i).Commit.Committer.Date.TimeOfDay} on {commits.ElementAt(i).Commit.Committer.Date.Day}/{commits.ElementAt(i).Commit.Committer.Date.Month}/{commits.ElementAt(i).Commit.Committer.Date.Year}.");
+                                else
+                                    gitbotResponse = ($"The user has no commits on the repo");
+                            }
+                            catch
+                            {
+                                gitbotResponse = ("Invalid user or repo entered.");
+                            }
 ```
 **Unique Utterances**
 * When was `<user>`’s last commit on `<repo>`?	
