@@ -4,33 +4,40 @@ To talk to GitBot, just initiate a conversation with him on one of the supported
 
 Here are the supported platforms:
 
-* [Web](#web)
-* [Email](#email)
-* [Slack](#slack)
 * [Facebook Messenger](#facebook-messenger)
+* [GroupMe](#groupme)
+* [Kik](#kik)
+* [Microsoft Teams](#microsoft-teams)
 * [Skype](#skype)
-* [SMS](#sms)
+* [Slack](#slack)
+* [Telegram](#telegram)
+* [Web](#web)
 
 # Supported Platforms
 
-## [Web](#web)
-<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/supported-platforms/web-screenshot.png" width="800">
-
-You can talk to GitBot on the web [here](https://nating.github.io/gitbot)!
-
-
 ## [Facebook Messenger](#facebook-messenger)
-You can't talk to GitBot on Facebook Messenger just yet (Come back in a few hours...)
+You can't talk to GitBot on Facebook just yet. We are waiting for the bot submission to be [reviewed by the Facebook team](https://developers.facebook.com/docs/apps/review).
 
-## [SMS](#sms)
-You can't text to GitBot just yet (Come back in a few hours...)
+## [GroupMe](#groupme)
+You can add GitBot to your GroupMe groups here: https://groupme.botframework.com/?botId=git-bot
 
-## [Email](#email)
-You can't email GitBot just yet (Come back in a few hours...)
+## [Kik](#kik)
+Scan this in Kik to get chatting with GitBot:  
+<img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/supported-platforms/kik-scan-code.png" width="300">
+
+## [Microsoft Teams](#microsoft-teams)
+Follow this link to get started with GitBot in Microsoft teams:  
+https://teams.microsoft.com/l/chat/0/0?users=28:ba351a4c-6fe2-4a5f-8ffa-3dedd8132a19
 
 ## [Skype](#skype)
-You can't talk to GitBot on Skype just yet (Come back in a few hours...)
+You can add GitBot to your Skype Contacts here: https://join.skype.com/bot/ba351a4c-6fe2-4a5f-8ffa-3dedd8132a19
 
 ## [Slack](#slack)
-You can't talk to GitBot on Slack just yet (Come back in a few hours...)
+You can't talk to GitBot on Slack just yet. We are waiting for the bot submission to be [reviewed by the Slack team](https://api.slack.com/tutorials/submitting-apps-to-the-directory#review)
+
+## [Telegram](#telegram)
+If you have Telegram, you can talk to GitBot here right now: https://telegram.me/Git1_Bot.
+
+## [Web](#web)
+You can talk to GitBot on the web [here](https://nating.github.io/gitbot)!
 
