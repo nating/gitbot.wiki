@@ -9,7 +9,8 @@
 * [Repository's Link](#repositorys-link)
 * [Repository's Number of Branches](#repositorys-number-of-branches) 
 * [Repository's Watcher Count](#repositorys-watcher-count)
-
+* [Repository's pull requests Count](#number-pullRequests-repo)
+* [Repository's lastest pull requests](#lastest-pullRequests-repo)
 ---
 
 ## [Contributor who commits earliest](#contributor-who-commits-earliest)
@@ -233,5 +234,71 @@ gitbotResponse = ($"There are {fork.Count} defined for the repository");
 * Display `<repo>` has been copied for how many times
 * fork times `<repo>` 
 * How many times has `<repo>` been forked?
+
+---
+
+## [Repository's pull requests Count](#number-pullRequests-repo)
+
+**Intent Name:** 'noOfPullRequestsOfRepo'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+                            try
+                            {
+                                var requests = await github.Repository.PullRequest.GetAllForRepository(repoOwner, repoName);
+                                if (requests.Count> 1)
+                                    gitbotResponse = ($"There are {requests.Count} pull requests in {repoName} repo.");
+                                else
+                                    gitbotResponse = ($"There is {requests.Count} pull requests in {repoName} repo.");
+                            } 
+                            catch
+                            {
+                                gitbotResponse = ($"The repo \"{repoOwner}/{repoName}\" does not exist");
+                            }
+```  
+**Unique Utterances**
+* How many pull requests on <repo>?
+* How many pull requests created on `<repo>` 
+* Number of pull requests on`<repo>` 
+* The `<repo>` has been forked for how many times
+* Give me number of pull requests of `<repo>`
+* Tell me the number of pull requests on `<repo>`
+* Get the number of pull requests on `<repo>`
+* Display `<repo>` has how many pull requests
+* pull requests quantity `<repo>` 
+* what is the count of pull requests on <repo>?
+
+---
+## [Repository's lastest pull requests](#lastest-pullRequests-repo)
+
+**Intent Name:** 'lastestPullRequestsOfRepo'  
+**Entities involved:** 'repoOwner', 'repoName'  
+**GitHub Code:**
+```
+var github = new GitHubClient(new ProductHeaderValue("GitBot"));
+ if (repoOwner == null) { gitbotResponse = ($"I think you mean \"{intent}\" but I didn't see a repoOwner."); break; }
+                            try
+                            {
+                                var requests = await github.Repository.PullRequest.GetAllForRepository(repoOwner, repoName);
+                                gitbotResponse = ($"The lastest pull request on {repoOwner}/{repoName} was {requests.ElementAt(0).Title}");
+                            }
+                            catch
+                            {
+                                gitbotResponse = ($"The repo \"{repoOwner}/{repoName}\" does not exist");
+                            }
+```  
+**Unique Utterances**
+* What is the lastest pull request on <repo>?
+* The lastest pull requests created on `<repo>` 
+* The most recent pull request on `<repo>` 
+* what is the lastest pull request `<repo>` 
+* Give me latest pull requests of `<repo>`
+* Tell me last pull request on `<repo>`
+* Get the most recent pull request created on `<repo>`
+* Display `<repo>` latest pull requests
+* pull requests last `<repo>` 
+* what is the name of latest pull requests on <repo>?
 
 ---
