@@ -23,7 +23,7 @@ Scan this in Kik to get chatting with GitBot:
 <img src="https://github.com/nating/gitbot/blob/master/docs/assets/wiki/supported-platforms/kik-scan-code.png" width="300">
 
 ## [Messenger](#messenger)
-You can start chatting to GitBot right now here: m.me/gitbot1738
+You can start chatting to GitBot right now here: https://m.me/gitbot1738
 
 ## [Microsoft Teams](#microsoft-teams)
 Follow this link to get started with GitBot in Microsoft teams:  
